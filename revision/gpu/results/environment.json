@@ -1,0 +1,11 @@
+{
+ "python": "3.13.18",
+ "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "cpu_count": 12,
+ "torch": "2.6.0+cu124",
+ "torchvision": "0.21.0+cu124",
+ "timm": "1.0.15",
+ "cuda": "12.4",
+ "cudnn": 90100,
+ "gpu": "NVIDIA L4"
+}

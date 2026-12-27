@@ -1,0 +1,13 @@
+model,seed,only_A_correct,only_A_clean_correct
+convnext_tiny,2025,1,3
+convnext_tiny,3407,0,0
+convnext_tiny,42,0,1
+efficientnet_b4,2025,1,0
+efficientnet_b4,3407,0,3
+efficientnet_b4,42,0,0
+resnet50,2025,0,0
+resnet50,3407,0,0
+resnet50,42,0,0
+vit_b16,2025,5,0
+vit_b16,3407,0,1
+vit_b16,42,0,1

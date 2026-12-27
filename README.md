@@ -108,6 +108,12 @@ scripts/run_repeated_splits.py      Repeated group-disjoint split experiments
 scripts/paper_utils.py              Shared model, data, metric, and plotting utilities
 ```
 
+Revision analyses:
+
+```text
+revision/                           Scripts, tables, and additional training runs of the revised manuscript
+```
+
 Summary and supplementary result files:
 
 ```text

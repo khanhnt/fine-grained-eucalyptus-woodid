@@ -1,0 +1,6 @@
+# Paths may be absolute or relative to this folder.
+data: ../data                     # Split B as train/ val/ test/, made by scripts/materialize_split.py
+ood: ../test_external             # E. globulus images (Cano Saenz et al., 2022)
+checkpoints: ../checkpoints       # {Model}_seed{seed}_best.pth from train_benchmark.py
+image_cache: ~/wood_cache         # resized images, can be deleted and rebuilt
+out: .                            # cache/ and outputs/ are written here

@@ -1,0 +1,13 @@
+model,seeds,prediction_agreement,errors_a,errors_b,shared_errors
+resnet50,42 vs 2025,90.63,42,8,7
+resnet50,42 vs 3407,89.37,42,28,15
+resnet50,2025 vs 3407,93.42,8,28,6
+efficientnet_b4,42 vs 2025,85.06,80,70,49
+efficientnet_b4,42 vs 3407,85.06,80,78,55
+efficientnet_b4,2025 vs 3407,84.56,70,78,47
+convnext_tiny,42 vs 2025,91.65,6,30,2
+convnext_tiny,42 vs 3407,100.0,6,6,6
+convnext_tiny,2025 vs 3407,91.65,30,6,2
+vit_b16,42 vs 2025,92.91,53,25,25
+vit_b16,42 vs 3407,96.2,53,52,45
+vit_b16,2025 vs 3407,92.15,25,52,23

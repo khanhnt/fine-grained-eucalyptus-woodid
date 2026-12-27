@@ -1,0 +1,169 @@
+variant,model,seed,cls,file,partner_in_train,pred,conf,ok
+A,resnet50,42,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9449,True
+A,resnet50,42,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.8755,True
+A,resnet50,42,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.8871,True
+A,resnet50,42,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.8942,True
+A,resnet50,42,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.8655,True
+A,resnet50,42,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9301,True
+A,resnet50,42,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.8938,True
+A_clean,resnet50,42,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.8053,True
+A_clean,resnet50,42,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.8656,True
+A_clean,resnet50,42,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9017,True
+A_clean,resnet50,42,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.8596,True
+A_clean,resnet50,42,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.8726,True
+A_clean,resnet50,42,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9098,True
+A_clean,resnet50,42,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.919,True
+A,resnet50,2025,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9118,True
+A,resnet50,2025,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.9374,True
+A,resnet50,2025,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.8263,True
+A,resnet50,2025,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9594,True
+A,resnet50,2025,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9562,True
+A,resnet50,2025,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.8849,True
+A,resnet50,2025,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9423,True
+A_clean,resnet50,2025,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9571,True
+A_clean,resnet50,2025,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.8879,True
+A_clean,resnet50,2025,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.8508,True
+A_clean,resnet50,2025,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.7601,True
+A_clean,resnet50,2025,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.7814,True
+A_clean,resnet50,2025,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.8248,True
+A_clean,resnet50,2025,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9163,True
+A,resnet50,3407,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.941,True
+A,resnet50,3407,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.9375,True
+A,resnet50,3407,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9275,True
+A,resnet50,3407,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9667,True
+A,resnet50,3407,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9245,True
+A,resnet50,3407,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9022,True
+A,resnet50,3407,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9101,True
+A_clean,resnet50,3407,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9416,True
+A_clean,resnet50,3407,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.9305,True
+A_clean,resnet50,3407,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9269,True
+A_clean,resnet50,3407,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9079,True
+A_clean,resnet50,3407,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.8995,True
+A_clean,resnet50,3407,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.8675,True
+A_clean,resnet50,3407,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.8679,True
+A,efficientnet_b4,42,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.7932,True
+A,efficientnet_b4,42,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.6265,True
+A,efficientnet_b4,42,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.8843,True
+A,efficientnet_b4,42,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9602,True
+A,efficientnet_b4,42,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9148,True
+A,efficientnet_b4,42,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.8831,True
+A,efficientnet_b4,42,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.965,True
+A_clean,efficientnet_b4,42,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.6798,True
+A_clean,efficientnet_b4,42,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.5731,True
+A_clean,efficientnet_b4,42,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.8834,True
+A_clean,efficientnet_b4,42,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9531,True
+A_clean,efficientnet_b4,42,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9198,True
+A_clean,efficientnet_b4,42,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.8676,True
+A_clean,efficientnet_b4,42,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9449,True
+A,efficientnet_b4,2025,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.8255,True
+A,efficientnet_b4,2025,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.5991,True
+A,efficientnet_b4,2025,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9478,True
+A,efficientnet_b4,2025,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.7979,True
+A,efficientnet_b4,2025,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.7675,True
+A,efficientnet_b4,2025,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9433,True
+A,efficientnet_b4,2025,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9655,True
+A_clean,efficientnet_b4,2025,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.7582,True
+A_clean,efficientnet_b4,2025,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.6591,True
+A_clean,efficientnet_b4,2025,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.946,True
+A_clean,efficientnet_b4,2025,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.857,True
+A_clean,efficientnet_b4,2025,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.6501,True
+A_clean,efficientnet_b4,2025,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9186,True
+A_clean,efficientnet_b4,2025,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9428,True
+A,efficientnet_b4,3407,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.8529,True
+A,efficientnet_b4,3407,Eucalyptus_grandis,328438.png,True,Eucalyptus_saligna,0.3534,False
+A,efficientnet_b4,3407,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9545,True
+A,efficientnet_b4,3407,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9413,True
+A,efficientnet_b4,3407,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9431,True
+A,efficientnet_b4,3407,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9448,True
+A,efficientnet_b4,3407,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9502,True
+A_clean,efficientnet_b4,3407,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.8244,True
+A_clean,efficientnet_b4,3407,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.4086,True
+A_clean,efficientnet_b4,3407,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9144,True
+A_clean,efficientnet_b4,3407,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9304,True
+A_clean,efficientnet_b4,3407,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9472,True
+A_clean,efficientnet_b4,3407,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9465,True
+A_clean,efficientnet_b4,3407,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9699,True
+A,convnext_tiny,42,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.92,True
+A,convnext_tiny,42,Eucalyptus_grandis,328438.png,True,Eucalyptus_saligna,0.6293,False
+A,convnext_tiny,42,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9142,True
+A,convnext_tiny,42,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9179,True
+A,convnext_tiny,42,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9182,True
+A,convnext_tiny,42,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9288,True
+A,convnext_tiny,42,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9256,True
+A_clean,convnext_tiny,42,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9196,True
+A_clean,convnext_tiny,42,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.5368,True
+A_clean,convnext_tiny,42,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.901,True
+A_clean,convnext_tiny,42,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9232,True
+A_clean,convnext_tiny,42,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9127,True
+A_clean,convnext_tiny,42,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9334,True
+A_clean,convnext_tiny,42,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9317,True
+A,convnext_tiny,2025,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.805,True
+A,convnext_tiny,2025,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.5437,True
+A,convnext_tiny,2025,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9038,True
+A,convnext_tiny,2025,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.915,True
+A,convnext_tiny,2025,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.8827,True
+A,convnext_tiny,2025,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9365,True
+A,convnext_tiny,2025,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9523,True
+A_clean,convnext_tiny,2025,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9171,True
+A_clean,convnext_tiny,2025,Eucalyptus_grandis,328438.png,True,Eucalyptus_saligna,0.5002,False
+A_clean,convnext_tiny,2025,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.89,True
+A_clean,convnext_tiny,2025,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9256,True
+A_clean,convnext_tiny,2025,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9313,True
+A_clean,convnext_tiny,2025,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9096,True
+A_clean,convnext_tiny,2025,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9297,True
+A,convnext_tiny,3407,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9168,True
+A,convnext_tiny,3407,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.7604,True
+A,convnext_tiny,3407,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.8995,True
+A,convnext_tiny,3407,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.8637,True
+A,convnext_tiny,3407,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.8947,True
+A,convnext_tiny,3407,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.916,True
+A,convnext_tiny,3407,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9159,True
+A_clean,convnext_tiny,3407,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9182,True
+A_clean,convnext_tiny,3407,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.7494,True
+A_clean,convnext_tiny,3407,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9371,True
+A_clean,convnext_tiny,3407,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9241,True
+A_clean,convnext_tiny,3407,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.927,True
+A_clean,convnext_tiny,3407,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9272,True
+A_clean,convnext_tiny,3407,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9289,True
+A,vit_b16,42,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9823,True
+A,vit_b16,42,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.8107,True
+A,vit_b16,42,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9367,True
+A,vit_b16,42,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.8928,True
+A,vit_b16,42,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.867,True
+A,vit_b16,42,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9024,True
+A,vit_b16,42,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9248,True
+A_clean,vit_b16,42,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.8788,True
+A_clean,vit_b16,42,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.3428,True
+A_clean,vit_b16,42,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9159,True
+A_clean,vit_b16,42,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.8643,True
+A_clean,vit_b16,42,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.8561,True
+A_clean,vit_b16,42,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.8721,True
+A_clean,vit_b16,42,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.8744,True
+A,vit_b16,2025,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9448,True
+A,vit_b16,2025,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.655,True
+A,vit_b16,2025,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9616,True
+A,vit_b16,2025,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9417,True
+A,vit_b16,2025,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9407,True
+A,vit_b16,2025,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.962,True
+A,vit_b16,2025,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9719,True
+A_clean,vit_b16,2025,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.8602,True
+A_clean,vit_b16,2025,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.4059,True
+A_clean,vit_b16,2025,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9553,True
+A_clean,vit_b16,2025,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9503,True
+A_clean,vit_b16,2025,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.9436,True
+A_clean,vit_b16,2025,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9567,True
+A_clean,vit_b16,2025,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9602,True
+A,vit_b16,3407,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.9096,True
+A,vit_b16,3407,Eucalyptus_grandis,328438.png,True,Eucalyptus_microcorys,0.3561,False
+A,vit_b16,3407,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9392,True
+A,vit_b16,3407,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.8905,True
+A,vit_b16,3407,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.8583,True
+A,vit_b16,3407,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.8635,True
+A,vit_b16,3407,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9459,True
+A_clean,vit_b16,3407,Eucalyptus_grandis,328422.png,True,Eucalyptus_grandis,0.8858,True
+A_clean,vit_b16,3407,Eucalyptus_grandis,328438.png,True,Eucalyptus_grandis,0.5507,True
+A_clean,vit_b16,3407,Eucalyptus_grandis,Eucalyptus grandis.3284.5 (139).png,False,Eucalyptus_grandis,0.9202,True
+A_clean,vit_b16,3407,Eucalyptus_microcorys,A021 - 20240323_231404.png,True,Eucalyptus_microcorys,0.9014,True
+A_clean,vit_b16,3407,Eucalyptus_microcorys,A028 - 20240323_231416.png,True,Eucalyptus_microcorys,0.8955,True
+A_clean,vit_b16,3407,Eucalyptus_microcorys,A031 - 20240323_231440.png,True,Eucalyptus_microcorys,0.9252,True
+A_clean,vit_b16,3407,Eucalyptus_microcorys,A042 - 20240323_231510.png,False,Eucalyptus_microcorys,0.9287,True

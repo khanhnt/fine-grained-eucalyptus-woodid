@@ -24,3 +24,9 @@ nohup.out
 !results_summary/
 !results_summary/*.csv
 !results_summary/*.md
+
+# Keep the revision tables, figures, and logits
+!revision/outputs/
+!revision/gpu/results/
+revision/cache/
+revision/gpu/work/

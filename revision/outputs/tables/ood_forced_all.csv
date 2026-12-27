@@ -1,0 +1,13 @@
+model,seed,top_class,top_pct,cladocalyx_pct,mean_conf,distribution
+resnet50,42,E. cladocalyx,91.27,91.27,0.724,E. cladocalyx 554; E. grandis 42; E. deglupta 11
+resnet50,2025,E. cladocalyx,96.54,96.54,0.831,E. cladocalyx 586; E. grandis 21
+resnet50,3407,E. cladocalyx,98.85,98.85,0.784,E. cladocalyx 600; E. grandis 5; E. deglupta 2
+efficientnet_b4,42,E. cladocalyx,92.75,92.75,0.618,E. cladocalyx 563; E. grandis 16; E. saligna 14; E. deglupta 11; E. diversicolor 2; E. microcorys 1
+efficientnet_b4,2025,E. cladocalyx,92.26,92.26,0.613,E. cladocalyx 560; E. deglupta 15; E. grandis 14; E. saligna 12; E. microcorys 3; E. diversicolor 2; S. hemisphericum 1
+efficientnet_b4,3407,E. cladocalyx,86.49,86.49,0.55,E. cladocalyx 525; E. grandis 29; E. saligna 28; E. microcorys 11; E. deglupta 11; E. camaldulensis 1; S. hemisphericum 1; E. diversicolor 1
+convnext_tiny,42,E. cladocalyx,99.34,99.34,0.882,E. cladocalyx 603; E. grandis 4
+convnext_tiny,2025,E. cladocalyx,97.53,97.53,0.849,E. cladocalyx 592; E. grandis 7; E. saligna 5; E. microcorys 2; E. deglupta 1
+convnext_tiny,3407,E. cladocalyx,99.01,99.01,0.858,E. cladocalyx 601; E. saligna 4; E. grandis 2
+vit_b16,42,E. cladocalyx,59.8,59.8,0.505,E. cladocalyx 363; E. grandis 197; E. microcorys 44; E. saligna 3
+vit_b16,2025,E. cladocalyx,79.08,79.08,0.585,E. cladocalyx 480; E. grandis 124; E. microcorys 2; E. deglupta 1
+vit_b16,3407,E. cladocalyx,89.46,89.46,0.71,E. cladocalyx 543; E. grandis 57; E. saligna 5; E. microcorys 2

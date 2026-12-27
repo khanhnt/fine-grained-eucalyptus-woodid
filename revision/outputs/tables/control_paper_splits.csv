@@ -1,0 +1,4 @@
+setting,f1,acc,n_train
+Split A,99.06,99.48,2150
+"Split A, paired train images removed",99.06,99.48,2137
+Split B,81.09,82.78,2029

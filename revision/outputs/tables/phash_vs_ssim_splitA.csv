@@ -1,0 +1,16 @@
+hamming,a,b,split_a,split_b,ssim,ssim_rank
+0,3360.Bạch đàn karigum.8(257).png,3360.Bạch đàn karigum.9 (291).png,val,train,0.9991,1
+2,328438.png,328439.png,test,train,0.6883,3
+6,Eucalyptus grandis.3284.5 (139).png,Eucalyptus grandis.3284.6 (156).png,test,val,0.0979,129363
+6,A025 - 20240323_231409.png,A026 - 20240323_231411.png,train,val,0.2207,6577
+6,A031 - 20240323_231440.png,A032 - 20240323_231442.png,test,train,0.8064,2
+8,A027 - 20240323_231413.png,A028 - 20240323_231416.png,train,test,0.1618,38268
+8,A030 - 20240323_231439.png,A031 - 20240323_231440.png,train,test,0.3342,1339
+10,328421.png,328422.png,train,test,0.2896,2143
+10,328429.png,328430.png,val,train,0.4787,4
+10,328429.png,328431.png,val,train,0.4756,5
+10,Eucalyptus microcorys.3283.3 (68).png,Eucalyptus microcorys.3283.4 (93).png,train,val,0.1272,79555
+10,A021 - 20240323_231404.png,A022 - 20240323_231405.png,test,train,0.174,28337
+10,A024 - 20240323_231408.png,A026 - 20240323_231411.png,train,val,0.1718,30020
+10,A041 - 20240323_231509.png,A042 - 20240323_231510.png,val,test,0.2457,3350
+10,A029 - 20240323_231430.png,A031 - 20240323_231440.png,train,test,0.2898,2140

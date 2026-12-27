@@ -1,0 +1,7 @@
+variant,seed,acc,f1,errors,err_folder,err_seen,err_unseen,val_f1,block_errors,pairs,T,T_noblock,clado,ood_conf
+LS,42,98.481,98.6506,6,0,0,6,90.127,40,{'Eucalyptus_microcorys>Eucalyptus_grandis': 6},0.9798,0.422,99.341,0.8818
+LS,2025,92.4051,91.0492,30,0,0,30,84.5755,40,"{'Eucalyptus_saligna>Eucalyptus_deglupta': 26, 'Eucalyptus_saligna>Eucalyptus_cladocalyx': 2, 'Eucalyptus_microcorys>Syzygium_hemisphericum': 1, 'Eucalyptus_microcorys>Eucalyptus_grandis': 1}",0.9558,0.6219,97.5288,0.8486
+LS,3407,98.481,98.6506,6,0,0,6,90.3422,40,{'Eucalyptus_microcorys>Eucalyptus_grandis': 6},0.9247,0.05,99.0115,0.8579
+noLS,42,97.9747,98.1782,8,0,0,8,89.9349,40,"{'Eucalyptus_microcorys>Eucalyptus_grandis': 7, 'Eucalyptus_saligna>Eucalyptus_cladocalyx': 1}",2.0287,0.539,100.0,0.9952
+noLS,2025,90.3797,89.1246,38,0,1,37,85.8406,40,"{'Eucalyptus_saligna>Eucalyptus_cladocalyx': 17, 'Eucalyptus_saligna>Eucalyptus_deglupta': 13, 'Eucalyptus_microcorys>Eucalyptus_grandis': 7, 'Eucalyptus_grandis>Syzygium_hemisphericum': 1}",1.9752,0.8111,96.2109,0.9328
+noLS,3407,97.7215,97.6988,9,0,0,9,88.4418,40,"{'Eucalyptus_microcorys>Eucalyptus_grandis': 3, 'Eucalyptus_saligna>Eucalyptus_deglupta': 3, 'Eucalyptus_saligna>Eucalyptus_cladocalyx': 3}",1.7772,0.5848,99.8353,0.9898

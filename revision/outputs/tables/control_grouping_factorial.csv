@@ -1,0 +1,121 @@
+grouping,phash_merge,allocation,split_seed,f1,acc,cross_pairs,n_test,pct_test_dated,pct_dated_in_train
+folder,no,random,0,96.304,95.928,31,614,13.192,70.504
+folder,no,random,1,100.0,100.0,28,489,17.791,68.885
+folder,no,random,2,68.371,52.979,17,621,14.01,69.964
+folder,no,random,3,100.0,100.0,25,457,18.162,70.504
+folder,no,random,4,99.078,99.574,34,470,17.66,69.964
+folder,no,random,5,78.994,69.841,32,630,13.651,69.604
+folder,no,random,6,100.0,100.0,14,332,26.506,68.885
+folder,no,random,7,99.467,99.737,15,380,22.632,69.245
+folder,no,random,8,99.535,99.752,16,403,21.092,69.424
+folder,no,random,9,90.639,86.927,27,589,14.092,69.604
+folder,no,random,10,99.178,99.573,29,468,18.59,69.424
+folder,no,random,11,75.619,68.461,33,929,8.719,69.604
+folder,no,random,12,94.91,97.418,33,581,14.286,70.683
+folder,no,random,13,98.633,99.302,22,430,19.535,69.604
+folder,no,random,14,100.0,100.0,17,464,17.888,69.964
+folder,no,random,15,96.22,96.0,27,550,15.273,70.144
+folder,no,random,16,99.549,99.735,16,378,22.751,69.245
+folder,no,random,17,100.0,100.0,27,363,23.967,69.065
+folder,no,random,18,100.0,100.0,18,386,22.28,70.144
+folder,no,random,19,99.768,99.742,13,388,22.165,69.245
+folder,yes,random,0,95.712,96.695,0,696,11.494,70.863
+folder,yes,random,1,98.619,99.309,0,579,15.717,68.885
+folder,yes,random,2,69.84,55.267,0,655,12.824,70.324
+folder,yes,random,3,100.0,100.0,0,412,21.845,68.885
+folder,yes,random,4,96.433,96.975,0,529,15.501,70.683
+folder,yes,random,5,81.604,69.634,0,629,13.355,69.784
+folder,yes,random,6,100.0,100.0,0,295,29.492,69.784
+folder,yes,random,7,99.343,99.734,0,376,22.34,68.165
+folder,yes,random,8,100.0,100.0,0,294,30.612,68.885
+folder,yes,random,9,90.646,86.678,0,578,14.706,69.604
+folder,yes,random,10,100.0,100.0,0,490,17.143,70.504
+folder,yes,random,11,76.792,69.424,0,955,9.11,69.424
+folder,yes,random,12,97.376,97.17,0,530,16.792,69.245
+folder,yes,random,13,98.633,99.221,0,385,22.338,69.964
+folder,yes,random,14,99.406,99.607,0,509,17.289,69.065
+folder,yes,random,15,95.545,96.402,0,528,17.235,68.705
+folder,yes,random,16,99.064,99.51,0,408,20.588,70.144
+folder,yes,random,17,100.0,100.0,0,501,17.365,68.345
+folder,yes,random,18,100.0,100.0,0,418,20.096,69.784
+folder,yes,random,19,100.0,100.0,0,305,28.852,68.165
+folder,no,size-balanced,0,84.054,86.863,37,373,43.432,45.144
+folder,no,size-balanced,1,84.108,86.863,26,373,43.432,45.144
+folder,no,size-balanced,2,83.94,86.595,36,373,43.432,45.144
+folder,no,size-balanced,3,84.064,86.863,33,373,43.432,45.144
+folder,no,size-balanced,4,84.954,87.399,29,373,43.432,45.144
+folder,no,size-balanced,5,84.206,86.863,40,373,43.432,45.144
+folder,no,size-balanced,6,83.613,86.595,33,373,43.432,45.144
+folder,no,size-balanced,7,83.504,86.595,41,373,43.432,45.144
+folder,no,size-balanced,8,84.219,86.863,39,373,43.432,45.144
+folder,no,size-balanced,9,83.585,86.595,36,373,43.432,45.144
+folder,no,size-balanced,10,83.915,86.595,22,373,43.432,45.144
+folder,no,size-balanced,11,83.65,86.595,39,373,43.432,45.144
+folder,no,size-balanced,12,84.755,87.131,20,373,43.432,45.144
+folder,no,size-balanced,13,83.616,86.595,24,373,43.432,45.144
+folder,no,size-balanced,14,83.37,86.327,36,373,43.432,45.144
+folder,no,size-balanced,15,83.507,86.327,28,373,43.432,45.144
+folder,no,size-balanced,16,84.729,87.131,27,373,43.432,45.144
+folder,no,size-balanced,17,83.053,85.791,26,373,43.432,45.144
+folder,no,size-balanced,18,83.813,86.595,31,373,43.432,45.144
+folder,no,size-balanced,19,82.767,86.059,20,373,43.432,45.144
+folder,yes,size-balanced,0,84.163,87.841,0,403,40.199,50.36
+folder,yes,size-balanced,1,84.108,87.841,0,403,40.199,50.36
+folder,yes,size-balanced,2,83.27,87.345,0,403,40.199,50.36
+folder,yes,size-balanced,3,83.934,87.841,0,403,40.199,50.36
+folder,yes,size-balanced,4,85.054,88.089,0,403,40.199,50.36
+folder,yes,size-balanced,5,83.872,87.593,0,403,40.199,50.36
+folder,yes,size-balanced,6,84.108,87.841,0,403,40.199,50.36
+folder,yes,size-balanced,7,84.171,87.841,0,403,40.199,50.36
+folder,yes,size-balanced,8,85.135,88.337,0,403,40.199,50.36
+folder,yes,size-balanced,9,85.235,88.337,0,403,40.199,50.36
+folder,yes,size-balanced,10,84.08,87.841,0,403,40.199,50.36
+folder,yes,size-balanced,11,84.46,88.089,0,403,40.199,50.36
+folder,yes,size-balanced,12,84.747,88.089,0,403,40.199,50.36
+folder,yes,size-balanced,13,84.206,87.841,0,403,40.199,50.36
+folder,yes,size-balanced,14,84.216,87.593,0,403,40.199,50.36
+folder,yes,size-balanced,15,84.755,88.089,0,403,40.199,50.36
+folder,yes,size-balanced,16,82.855,87.097,0,403,40.199,50.36
+folder,yes,size-balanced,17,82.954,87.097,0,403,40.199,50.36
+folder,yes,size-balanced,18,84.171,87.841,0,403,40.199,50.36
+folder,yes,size-balanced,19,83.157,87.097,0,403,40.199,50.36
+species code,no,size-balanced,0,82.465,83.288,14,365,64.658,18.345
+species code,no,size-balanced,1,82.378,83.014,15,365,64.658,18.345
+species code,no,size-balanced,2,84.703,84.932,15,365,64.658,18.345
+species code,no,size-balanced,3,82.283,82.466,15,365,64.658,18.345
+species code,no,size-balanced,4,81.499,81.37,13,365,64.658,18.345
+species code,no,size-balanced,5,82.648,82.74,13,365,64.658,18.345
+species code,no,size-balanced,6,84.063,84.384,13,365,64.658,18.345
+species code,no,size-balanced,7,82.32,82.74,12,365,64.658,18.345
+species code,no,size-balanced,8,80.569,80.548,12,365,64.658,18.345
+species code,no,size-balanced,9,81.087,80.822,12,365,64.658,18.345
+species code,no,size-balanced,10,79.838,80.274,9,365,64.658,18.345
+species code,no,size-balanced,11,81.547,82.466,13,365,64.658,18.345
+species code,no,size-balanced,12,82.998,83.288,14,365,64.658,18.345
+species code,no,size-balanced,13,81.483,83.014,14,365,64.658,18.345
+species code,no,size-balanced,14,83.668,83.562,14,365,64.658,18.345
+species code,no,size-balanced,15,81.128,81.37,16,365,64.658,18.345
+species code,no,size-balanced,16,82.108,82.74,11,365,64.658,18.345
+species code,no,size-balanced,17,82.235,83.288,15,365,64.658,18.345
+species code,no,size-balanced,18,79.856,80.548,16,365,64.658,18.345
+species code,no,size-balanced,19,82.013,82.466,12,365,64.658,18.345
+species code,yes,size-balanced,0,82.356,84.051,0,395,59.747,18.345
+species code,yes,size-balanced,1,83.459,85.063,0,395,59.747,18.345
+species code,yes,size-balanced,2,84.2,85.316,0,395,59.747,18.345
+species code,yes,size-balanced,3,81.915,82.785,0,395,59.747,18.345
+species code,yes,size-balanced,4,81.973,83.544,0,395,59.747,18.345
+species code,yes,size-balanced,5,84.419,85.316,0,395,59.747,18.345
+species code,yes,size-balanced,6,83.756,85.316,0,395,59.747,18.345
+species code,yes,size-balanced,7,81.911,83.544,0,395,59.747,18.345
+species code,yes,size-balanced,8,80.112,82.532,0,395,59.747,18.345
+species code,yes,size-balanced,9,82.891,84.304,0,395,59.747,18.345
+species code,yes,size-balanced,10,83.433,85.063,0,395,59.747,18.345
+species code,yes,size-balanced,11,79.916,82.278,0,395,59.747,18.345
+species code,yes,size-balanced,12,80.555,82.785,0,395,59.747,18.345
+species code,yes,size-balanced,13,82.922,84.81,0,395,59.747,18.345
+species code,yes,size-balanced,14,81.046,83.291,0,395,59.747,18.345
+species code,yes,size-balanced,15,83.947,85.063,0,395,59.747,18.345
+species code,yes,size-balanced,16,80.832,82.532,0,395,59.747,18.345
+species code,yes,size-balanced,17,84.435,85.57,0,395,59.747,18.345
+species code,yes,size-balanced,18,83.012,84.557,0,395,59.747,18.345
+species code,yes,size-balanced,19,81.77,83.544,0,395,59.747,18.345

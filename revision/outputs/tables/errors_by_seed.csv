@@ -1,0 +1,13 @@
+model,seed,n_errors,f1_macro,n_confusion_pairs
+resnet50,42,42,86.47,2
+resnet50,2025,8,97.79,3
+resnet50,3407,28,92.73,3
+efficientnet_b4,42,80,79.01,8
+efficientnet_b4,2025,70,80.97,11
+efficientnet_b4,3407,78,78.13,11
+convnext_tiny,42,6,98.65,1
+convnext_tiny,2025,30,91.05,4
+convnext_tiny,3407,6,98.65,1
+vit_b16,42,53,81.9,3
+vit_b16,2025,25,92.84,2
+vit_b16,3407,52,84.21,3

@@ -1,0 +1,37 @@
+model,seed,exposure,sum,count
+convnext_tiny,42,"dated, not in train",6,102
+convnext_tiny,42,"dated, same class+date in train",0,134
+convnext_tiny,42,folder,0,159
+convnext_tiny,2025,"dated, not in train",30,102
+convnext_tiny,2025,"dated, same class+date in train",0,134
+convnext_tiny,2025,folder,0,159
+convnext_tiny,3407,"dated, not in train",6,102
+convnext_tiny,3407,"dated, same class+date in train",0,134
+convnext_tiny,3407,folder,0,159
+efficientnet_b4,42,"dated, not in train",47,102
+efficientnet_b4,42,"dated, same class+date in train",33,134
+efficientnet_b4,42,folder,0,159
+efficientnet_b4,2025,"dated, not in train",36,102
+efficientnet_b4,2025,"dated, same class+date in train",34,134
+efficientnet_b4,2025,folder,0,159
+efficientnet_b4,3407,"dated, not in train",54,102
+efficientnet_b4,3407,"dated, same class+date in train",24,134
+efficientnet_b4,3407,folder,0,159
+resnet50,42,"dated, not in train",42,102
+resnet50,42,"dated, same class+date in train",0,134
+resnet50,42,folder,0,159
+resnet50,2025,"dated, not in train",8,102
+resnet50,2025,"dated, same class+date in train",0,134
+resnet50,2025,folder,0,159
+resnet50,3407,"dated, not in train",28,102
+resnet50,3407,"dated, same class+date in train",0,134
+resnet50,3407,folder,0,159
+vit_b16,42,"dated, not in train",52,102
+vit_b16,42,"dated, same class+date in train",1,134
+vit_b16,42,folder,0,159
+vit_b16,2025,"dated, not in train",24,102
+vit_b16,2025,"dated, same class+date in train",1,134
+vit_b16,2025,folder,0,159
+vit_b16,3407,"dated, not in train",51,102
+vit_b16,3407,"dated, same class+date in train",1,134
+vit_b16,3407,folder,0,159
